@@ -366,6 +366,7 @@ public class MainActivity extends Activity {
         allowedDomains.add("fileserviceuploadsperm.blob.core.windows.net");
         allowedDomains.add("cdn.oaistatic.com");
         allowedDomains.add("oaiusercontent.com");
+        allowedDomains.add("challenges.cloudflare.com");
 
     }
 
