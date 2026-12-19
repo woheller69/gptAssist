@@ -10,8 +10,8 @@ android {
         applicationId "org.woheller69.gptassist"
         minSdk 21
         targetSdk 35
-        versionCode 240
-        versionName "2.40"
+        versionCode 250
+        versionName "2.50"
     }
 
     buildTypes {
